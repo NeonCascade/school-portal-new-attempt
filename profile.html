@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Profile | Greenwood High</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="profile-page">
+    <header>
+        <div class="logo">
+            <h1>Greenwood High</h1>
+            <img src="./freepik__the-style-is-candid-image-photography-with-natural__39775.png" alt="School Logo">
+        </div>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="profile.html" class="active">Student Profile</a></li>
+                <li><a href="courses.html">Courses</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="profile">
+            <h2>Student Profile</h2>
+            <div class="profile-card">
+                <img src="./anime-girl-autumn-scenery.jpg" alt="Student Photo" class="profile-pic">
+                <div class="profile-info">
+                    <p><strong>Name:</strong> Amina Johnson</p>
+                    <p><strong>Age:</strong> 16</p>
+                    <p><strong>Grade:</strong> 11</p>
+                    <p><strong>Status:</strong> <span id="student-status">Active</span></p>
+                    
+                    <div class="contact-section">
+                        <h3>Contact Information</h3>
+                        <div id="contact-info" class="contact-info"></div>
+                        <div class="contact-buttons">
+                            <button id="show-email">Show Email</button>
+                            <button id="show-phone">Show Phone</button>
+                            <button id="hide-contact">Hide Contact Info</button>
+                        </div>
+                    </div>
+                    
+                    <div class="status-update">
+                        <h3>Update Status</h3>
+                        <input type="text" id="status-input" placeholder="New status">
+                        <button id="update-status-btn">Update</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2023 Greenwood High School. All rights reserved.</p>
+    </footer>
+    <button id="theme-toggle">🌙 Dark Mode</button>
+    <script src="script.js"></script>
+</body>
+</html>

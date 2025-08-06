@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Courses | Greenwood High</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="courses-page">
+    <header>
+        <div class="logo">
+            <h1>Greenwood High</h1>
+            <img src="./freepik__the-style-is-candid-image-photography-with-natural__39775.png" alt="School Logo">
+        </div>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="profile.html">Student Profile</a></li>
+                <li><a href="courses.html" class="active">Courses</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="courses">
+            <h2>Available Courses</h2>
+            
+            <div class="filter-buttons">
+                <button id="filter-all">All Courses</button>
+                <button id="filter-grade10">Grade 10</button>
+                <button id="filter-grade11">Grade 11</button>
+            </div>
+
+            <div class="search-container">
+                <input type="text" id="search" placeholder="Search courses...">
+            </div>
+            
+            <div id="courses-container" class="courses-grid">
+                <!-- Courses will be rendered here by JavaScript -->
+            </div>
+            
+            <div class="add-course">
+                <h3>Add New Course</h3>
+                <form id="add-course-form">
+                    <input type="text" id="course-name" placeholder="Course Name" required>
+                    <select id="course-grade" required>
+                        <option value="">Select Grade</option>
+                        <option value="10">Grade 10</option>
+                        <option value="11">Grade 11</option>
+                    </select>
+                    <button type="submit">Add Course</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2023 Greenwood High School. All rights reserved.</p>
+    </footer>
+    <button id="theme-toggle">🌙 Dark Mode</button>
+    <script src="script.js"></script>
+</body>
+</html>
